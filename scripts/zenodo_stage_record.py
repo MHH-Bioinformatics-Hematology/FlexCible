@@ -58,6 +58,7 @@ CELLS = ["a549", "cd14mono", "gm12878", "gm23248", "h1", "hct116", "hepg2", "hff
 BINS = ["25", "10", "5", "2"]
 DOI = "10.5281/zenodo.23922797"
 REPO_URL = "https://github.com/MHH-Bioinformatics-Hematology/FlexCible"
+CODE_DOI = "10.5281/zenodo.23982219"   # archive of the v0.1.0 release
 ZENODO_GB = 50.0
 ZENODO_FILES = 100
 STORED = {".cool", ".pt", ".gz", ".tar", ".zip"}     # already compressed or incompressible
@@ -221,7 +222,7 @@ README = """# FlexCible: released model, consensus maps and result tables
 
 Data record of the manuscript "FlexCible: flexible-input prediction of chromatin architecture from chromatin
 marks and a consensus matrix" (Joachim Wolff, Hannover Medical School). Code and documentation:
-{repo}. DOI of this record: {doi}. One zip per topic; `manifest.csv` lists every file with its size
+{repo}, archived as doi:{code_doi} (v0.1.0). DOI of this record: {doi}. One zip per topic; `manifest.csv` lists every file with its size
 and SHA-256.
 
 ## flexcible_released_model.zip
@@ -403,7 +404,7 @@ def main():
         notice = (notice.replace("(records 1 and 2)", "(`flexcible_released_model.zip`, `benchmark_models.zip`)")
                   .replace("(record 3)", "(the map zips)").replace("(record 4)", "(`tables.zip`)"))
         (out / "NOTICE_DATA.md").write_text(notice)
-        (out / "README.md").write_text(README.format(doi=DOI, repo=REPO_URL))
+        (out / "README.md").write_text(README.format(doi=DOI, repo=REPO_URL, code_doi=CODE_DOI))
         meta = {"metadata": {
             "title": "FlexCible: released model, consensus maps and result tables",
             "upload_type": "dataset",
@@ -411,7 +412,8 @@ def main():
             "creators": [{"name": "Wolff, Joachim", "affiliation": "Department of Hematology, Hemostasis, Oncology and Cell Therapy, Hannover Medical School", "orcid": "ORCID_TO_FILL"}],
             "license": "cc-by-4.0", "access_right": "open", "doi": DOI,
             "keywords": ["Hi-C", "chromatin architecture", "deep learning", "model checkpoints", "consensus contact map"],
-            "related_identifiers": [{"identifier": REPO_URL, "relation": "isSupplementTo", "scheme": "url", "resource_type": "software"}],
+            "related_identifiers": [{"identifier": REPO_URL, "relation": "isSupplementTo", "scheme": "url", "resource_type": "software"},
+                                    {"identifier": CODE_DOI, "relation": "isSupplementTo", "scheme": "doi", "resource_type": "software"}],
             "version": "1.0.0", "language": "eng"}}
         (out / "metadata.json").write_text(json.dumps(meta, indent=2) + "\n")
 
