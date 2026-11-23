@@ -1,0 +1,260 @@
+label,mark,accession,experiment,reps,size_gb,summary
+bcell,CTCF,ENCFF035DJL,ENCSR000AUV,2,1.11,female adult (27 years) female adult (43 years)
+bcell,H3K27ac,ENCFF696PMM,ENCSR000AUP,2,1.5,female adult (27 years)
+bcell,H3K27me3,ENCFF912XPS,ENCSR522EGW,2,0.22,
+bcell,H3K36me3,ENCFF542ITD,ENCSR789RGI,2,0.12,
+bcell,H3K4me1,ENCFF952VUV,ENCSR290YLQ,2,1.49,female adult (27 years)
+bcell,H3K4me2,ENCFF740DHL,ENCSR000AUY,2,1.08,female adult (27 years) female adult (43 years)
+bcell,H3K4me3,ENCFF682CXH,ENCSR269OVV,2,0.13,
+bcell,H3K79me2,ENCFF121MXA,ENCSR051VDI,1,0.62,female adult (27 years)
+bcell,H3K9ac,ENCFF414RAS,ENCSR799SLA,2,1.26,female adult (27 years) female adult (43 years)
+bcell,H3K9me3,ENCFF928BKZ,ENCSR295PSK,1,0.05,
+bcell,H4K20me1,ENCFF758HKC,ENCSR000AVJ,2,0.7,female adult (27 years)
+ocily7,CTCF,ENCFF975BGM,ENCSR027HML,2,1.56,
+ocily7,H3K27ac,ENCFF611XLA,ENCSR447ZGY,2,0.87,
+ocily7,H3K36me3,ENCFF072PTR,ENCSR243AIS,2,1.68,
+ocily7,H3K4me1,ENCFF744VPV,ENCSR060WGK,2,0.93,
+ocily7,H3K4me2,ENCFF802YGS,ENCSR850QKN,2,1.26,
+ocily7,H3K4me3,ENCFF630BQS,ENCSR005SXO,2,0.91,
+ocily7,H3K79me2,ENCFF109TED,ENCSR347DAG,2,1.58,
+ocily7,H3K9me3,ENCFF906KKY,ENCSR389WWC,2,2.02,
+ocily7,H4K20me1,ENCFF067DPC,ENCSR747ZDF,2,1.83,
+tcd8,CTCF,ENCFF610YCP,ENCSR116AKQ,1,1.04,male adult (21 years)
+tcd8,H3K27ac,ENCFF495UDL,ENCSR835OJV,2,0.88,
+tcd8,H3K27me3,ENCFF115QAJ,ENCSR797GOJ,2,0.84,
+tcd8,H3K36me3,ENCFF555QTG,ENCSR694CDP,2,1.02,
+tcd8,H3K4me1,ENCFF832EOA,ENCSR631BPS,2,0.97,
+tcd8,H3K4me3,ENCFF892ETR,ENCSR231FDF,2,0.92,
+tcd8,H3K9ac,ENCFF872UPB,ENCSR348UWU,1,0.41,male adult (21 years)
+tcd8,H3K9me3,ENCFF915RCT,ENCSR905SHH,2,1.03,
+endoderm,CTCF,ENCFF976GAM,ENCSR398RET,2,1.7,female embryo (5 days)
+endoderm,H3K27ac,ENCFF504UNY,ENCSR193VOB,2,2.68,female embryo (5 days)
+endoderm,H3K27me3,ENCFF149KFW,ENCSR758YNR,2,2.45,female embryo (5 days)
+endoderm,H3K36me3,ENCFF171JEJ,ENCSR110OND,2,2.86,female embryo (5 days)
+endoderm,H3K4me1,ENCFF839HWB,ENCSR531CWB,2,4.03,female embryo (5 days)
+endoderm,H3K4me3,ENCFF084BWL,ENCSR446ZCY,2,1.12,male embryo
+endoderm,H3K9ac,ENCFF813HLF,ENCSR695DDA,2,0.91,male embryo
+endoderm,H3K9me3,ENCFF659UZK,ENCSR102GPT,2,1.98,female embryo (5 days)
+tcd4_act,CTCF,ENCFF523IEI,ENCSR806WWX,1,1.46,male adult (20 years) treated with anti-CD3 and anti-CD28 coated beads for 36 hours
+tcd4_act,H3K27ac,ENCFF151LJA,ENCSR360XNZ,1,0.8,"male adult (35 years) treated with 10 ng/mL Interleukin-2 for 14 days, anti-CD3 and anti-CD28 coated beads for 24 hours, anti-CD3 and anti-CD28 coated beads for 14 days"
+tcd4_act,H3K27me3,ENCFF035DBM,ENCSR333JIO,1,1.74,male adult (20 years) treated with anti-CD3 and anti-CD28 coated beads for 36 hours
+tcd4_act,H3K36me3,ENCFF142AGX,ENCSR534UDS,1,1.38,"male adult (20 years) treated with 10 ng/mL Interleukin-2 for 5 days, anti-CD3 and anti-CD28 coated beads for 7 days"
+tcd4_act,H3K4me1,ENCFF075XMI,ENCSR440SZD,1,1.61,"male adult (35 years) treated with 10 ng/mL Interleukin-2 for 14 days, anti-CD3 and anti-CD28 coated beads for 24 hours, anti-CD3 and anti-CD28 coated beads for 14 days"
+tcd4_act,H3K4me3,ENCFF721IBM,ENCSR487INP,1,0.58,male adult (20 years) treated with anti-CD3 and anti-CD28 coated beads for 36 hours
+tcd4_act,H3K9me3,ENCFF586TFS,ENCSR731QQG,1,1.57,"male adult (20 years) treated with 10 ng/mL Interleukin-2 for 5 days, anti-CD3 and anti-CD28 coated beads for 7 days"
+bcell_act,CTCF,ENCFF082BVA,ENCSR105HEC,1,1.09,male adult (22 years) treated with 0.5 μM CpG ODN for 24 hours
+bcell_act,H3K27ac,ENCFF632AAY,ENCSR685KZA,1,0.77,male adult (22 years) treated with 0.5 μM CpG ODN for 24 hours
+bcell_act,H3K27me3,ENCFF237BOB,ENCSR589LHR,1,1.8,male adult (22 years) treated with 0.5 μM CpG ODN for 24 hours
+bcell_act,H3K36me3,ENCFF601TVG,ENCSR582AGX,1,1.27,male adult (22 years) treated with 0.5 μM CpG ODN for 24 hours
+bcell_act,H3K4me1,ENCFF967SYO,ENCSR156BXM,1,1.41,male adult (22 years) treated with 0.5 μM CpG ODN for 24 hours
+bcell_act,H3K4me3,ENCFF044RVB,ENCSR791CAF,1,0.41,male adult (22 years) treated with 0.5 μM CpG ODN for 24 hours
+bcell_act,H3K9me3,ENCFF954LES,ENCSR445LTM,1,1.83,male adult (22 years) treated with 0.5 μM CpG ODN for 24 hours
+chondro,CTCF,ENCFF044ORH,ENCSR190BZA,2,1.3,female embryo (5 days)
+chondro,H3K27ac,ENCFF317LGP,ENCSR925IAP,1,0.7,female embryo (5 days)
+chondro,H3K27me3,ENCFF158SNQ,ENCSR436PLB,2,2.22,female embryo (5 days)
+chondro,H3K36me3,ENCFF316ENB,ENCSR115EBL,2,2.46,female embryo (5 days)
+chondro,H3K4me1,ENCFF845RMS,ENCSR117SLI,2,2.56,female embryo (5 days)
+chondro,H3K4me3,ENCFF466YVQ,ENCSR434WEY,1,0.28,female embryo (5 days)
+chondro,H3K9me3,ENCFF954GFR,ENCSR494CRX,2,4.16,female embryo (5 days)
+tcd4,CTCF,ENCFF443YUJ,ENCSR470KCE,1,0.94,male adult (20 years)
+tcd4,H3K27ac,ENCFF892JDN,ENCSR546SDM,1,0.67,
+tcd4,H3K27me3,ENCFF168UFN,ENCSR043SBG,2,1.07,
+tcd4,H3K36me3,ENCFF435MWB,ENCSR828WZG,2,0.98,
+tcd4,H3K4me1,ENCFF830YRD,ENCSR777RWW,2,0.68,
+tcd4,H3K4me3,ENCFF296NOR,ENCSR263WLD,2,0.49,
+tcd4,H3K9me3,ENCFF853JHP,ENCSR453GNY,2,1.06,
+a673,CTCF,ENCFF070LLG,ENCSR611JJS,2,1.37,
+a673,H3K27ac,ENCFF213BSP,ENCSR714TJD,2,1.22,
+a673,H3K27me3,ENCFF061CVO,ENCSR747BYL,2,1.68,
+a673,H3K36me3,ENCFF014WRA,ENCSR581PUR,2,1.2,
+a673,H3K4me1,ENCFF820QRK,ENCSR521IZK,2,0.94,
+a673,H3K4me3,ENCFF958CFK,ENCSR435FGK,2,1.04,
+a673,H3K9me3,ENCFF163YOI,ENCSR988EGR,2,1.28,
+tcd8_act,CTCF,ENCFF452UFT,ENCSR347MXL,1,1.08,male adult (21 years) treated with anti-CD3 and anti-CD28 coated beads for 36 hours
+tcd8_act,H3K27ac,ENCFF519AHX,ENCSR728KQL,1,1.0,"male adult (21 years) treated with 10 ng/mL Interleukin-2 for 5 days, anti-CD3 and anti-CD28 coated beads for 7 days"
+tcd8_act,H3K27me3,ENCFF347RYR,ENCSR772DTU,1,1.6,male adult (21 years) treated with anti-CD3 and anti-CD28 coated beads for 36 hours
+tcd8_act,H3K36me3,ENCFF987RAD,ENCSR854MXR,1,1.46,"male adult (21 years) treated with 10 ng/mL Interleukin-2 for 5 days, anti-CD3 and anti-CD28 coated beads for 7 days"
+tcd8_act,H3K4me1,ENCFF273PJH,ENCSR801PPM,1,1.19,male adult (21 years) treated with anti-CD3 and anti-CD28 coated beads for 36 hours
+tcd8_act,H3K4me3,ENCFF406HAS,ENCSR733FGY,1,0.47,"male adult (21 years) treated with 10 ng/mL Interleukin-2 for 5 days, anti-CD3 and anti-CD28 coated beads for 7 days"
+tcd8_act,H3K9me3,ENCFF525AHL,ENCSR190DMP,1,1.46,male adult (21 years) treated with anti-CD3 and anti-CD28 coated beads for 36 hours
+calu3,CTCF,ENCFF870RGM,ENCSR921ERP,1,0.91,
+calu3,H3K27ac,ENCFF825DNE,ENCSR976GAB,1,1.05,
+calu3,H3K27me3,ENCFF789XZB,ENCSR433UIY,1,1.42,
+calu3,H3K36me3,ENCFF523WUG,ENCSR223QCG,1,0.74,
+calu3,H3K4me1,ENCFF585DVB,ENCSR198AUP,1,1.31,
+calu3,H3K4me3,ENCFF996VRO,ENCSR433FAZ,1,0.46,
+calu3,H3K9me3,ENCFF692YDB,ENCSR288ZHE,1,1.17,
+mcf10a,CTCF,ENCFF593ZYF,ENCSR193SZD,1,0.6,
+mcf10a,H3K27ac,ENCFF282YCX,ENCSR685JSL,1,0.6,
+mcf10a,H3K27me3,ENCFF274LWG,ENCSR884WUC,1,0.93,
+mcf10a,H3K36me3,ENCFF634LDP,ENCSR362VGZ,1,0.3,
+mcf10a,H3K4me1,ENCFF714NIL,ENCSR585PIL,1,1.2,
+mcf10a,H3K4me3,ENCFF548SFG,ENCSR291QUA,1,0.23,
+mcf10a,H3K9me3,ENCFF423DKY,ENCSR049WGG,1,1.28,
+hues64,H3K27ac,ENCFF162YIX,ENCSR804MAP,2,0.89,
+hues64,H3K27me3,ENCFF441TOI,ENCSR634MAK,2,0.98,
+hues64,H3K36me3,ENCFF461TKK,ENCSR426UWA,2,1.18,
+hues64,H3K4me1,ENCFF971FFZ,ENCSR845WAQ,2,1.26,
+hues64,H3K4me3,ENCFF672FMX,ENCSR894OYM,2,0.79,
+hues64,H3K9ac,ENCFF188BQL,ENCSR470PLJ,2,1.2,
+hues64,H3K9me3,ENCFF969TVW,ENCSR316MNI,2,0.87,
+mesothel,CTCF,ENCFF962LOU,ENCSR647SQF,1,1.02,female embryo (5 days)
+mesothel,H3K27ac,ENCFF109WCV,ENCSR432LMR,2,2.37,female embryo (5 days)
+mesothel,H3K27me3,ENCFF735YRI,ENCSR947ZBW,2,2.82,female embryo (5 days)
+mesothel,H3K36me3,ENCFF752AIE,ENCSR191AZW,2,4.42,female embryo (5 days)
+mesothel,H3K4me1,ENCFF684BFD,ENCSR213GNK,2,3.94,female embryo (5 days)
+mesothel,H3K4me3,ENCFF712FDJ,ENCSR884LIO,2,0.78,female embryo (5 days)
+mesothel,H3K9me3,ENCFF798DIB,ENCSR726DXL,2,4.61,female embryo (5 days)
+th1,H3K27ac,ENCFF503ZDS,ENCSR128HUJ,1,0.65,"male adult (35 years) treated with 1 μg/mL Interleukin-4 antibody for 36 hours, 30 ng/mL Interleukin-12 subunit alpha for 36 hours, 30 ng/mL Interleukin-12 subunit beta for 36 hours"
+th1,H3K27me3,ENCFF431RFQ,ENCSR005QYU,1,1.38,"male adult (35 years) treated with 1 μg/mL Interleukin-4 antibody for 36 hours, 30 ng/mL Interleukin-12 subunit alpha for 36 hours, 30 ng/mL Interleukin-12 subunit beta for 36 hours"
+th1,H3K36me3,ENCFF232VRL,ENCSR005ZRX,1,1.15,"male adult (35 years) treated with 1 μg/mL Interleukin-4 antibody for 36 hours, 30 ng/mL Interleukin-12 subunit alpha for 36 hours, 30 ng/mL Interleukin-12 subunit beta for 36 hours"
+th1,H3K4me1,ENCFF187DFP,ENCSR975JXS,1,1.32,"male adult (35 years) treated with 1 μg/mL Interleukin-4 antibody for 36 hours, 30 ng/mL Interleukin-12 subunit alpha for 36 hours, 30 ng/mL Interleukin-12 subunit beta for 36 hours"
+th1,H3K4me3,ENCFF807SHG,ENCSR856YVD,1,0.34,"male adult (35 years) treated with 1 μg/mL Interleukin-4 antibody for 36 hours, 30 ng/mL Interleukin-12 subunit alpha for 36 hours, 30 ng/mL Interleukin-12 subunit beta for 36 hours"
+th1,H3K9me3,ENCFF304LXB,ENCSR718FWH,1,1.45,"male adult (35 years) treated with 1 μg/mL Interleukin-4 antibody for 36 hours, 30 ng/mL Interleukin-12 subunit alpha for 36 hours, 30 ng/mL Interleukin-12 subunit beta for 36 hours"
+th1_act,H3K27ac,ENCFF288VHI,ENCSR575TRE,1,0.69,"male adult (35 years) treated with anti-CD3 and anti-CD28 coated beads for 24 hours, 30 ng/mL Interleukin-12 subunit beta for 36 hours, 10 ng/mL Interleukin-2 for 14 days, anti-CD3 and anti-CD28 coated beads for 14 days, 1 μg/mL Interleukin-4 antibody for 36 hours, 30 ng/mL Interleukin-12 subunit alpha for 36 hours"
+th1_act,H3K27me3,ENCFF970AVB,ENCSR068YVZ,1,1.07,"male adult (35 years) treated with anti-CD3 and anti-CD28 coated beads for 24 hours, 30 ng/mL Interleukin-12 subunit beta for 36 hours, 10 ng/mL Interleukin-2 for 14 days, anti-CD3 and anti-CD28 coated beads for 14 days, 1 μg/mL Interleukin-4 antibody for 36 hours, 30 ng/mL Interleukin-12 subunit alpha for 36 hours"
+th1_act,H3K36me3,ENCFF592ODF,ENCSR864OKB,1,1.16,"male adult (35 years) treated with anti-CD3 and anti-CD28 coated beads for 24 hours, 30 ng/mL Interleukin-12 subunit beta for 36 hours, 10 ng/mL Interleukin-2 for 14 days, anti-CD3 and anti-CD28 coated beads for 14 days, 1 μg/mL Interleukin-4 antibody for 36 hours, 30 ng/mL Interleukin-12 subunit alpha for 36 hours"
+th1_act,H3K4me1,ENCFF003MUW,ENCSR102SOR,1,1.58,"male adult (35 years) treated with anti-CD3 and anti-CD28 coated beads for 24 hours, 30 ng/mL Interleukin-12 subunit beta for 36 hours, 10 ng/mL Interleukin-2 for 14 days, anti-CD3 and anti-CD28 coated beads for 14 days, 1 μg/mL Interleukin-4 antibody for 36 hours, 30 ng/mL Interleukin-12 subunit alpha for 36 hours"
+th1_act,H3K4me3,ENCFF955HLZ,ENCSR537KJA,1,0.39,"male adult (35 years) treated with anti-CD3 and anti-CD28 coated beads for 24 hours, 30 ng/mL Interleukin-12 subunit beta for 36 hours, 10 ng/mL Interleukin-2 for 14 days, anti-CD3 and anti-CD28 coated beads for 14 days, 1 μg/mL Interleukin-4 antibody for 36 hours, 30 ng/mL Interleukin-12 subunit alpha for 36 hours"
+th1_act,H3K9me3,ENCFF395ZGH,ENCSR433EWI,1,1.37,"male adult (35 years) treated with anti-CD3 and anti-CD28 coated beads for 24 hours, 30 ng/mL Interleukin-12 subunit beta for 36 hours, 10 ng/mL Interleukin-2 for 14 days, anti-CD3 and anti-CD28 coated beads for 14 days, 1 μg/mL Interleukin-4 antibody for 36 hours, 30 ng/mL Interleukin-12 subunit alpha for 36 hours"
+tcd4_naive,H3K27ac,ENCFF599VAD,ENCSR120WKZ,2,0.44,
+tcd4_naive,H3K27me3,ENCFF853MDG,ENCSR637IOH,2,0.98,
+tcd4_naive,H3K36me3,ENCFF153OTG,ENCSR716CWA,2,1.29,
+tcd4_naive,H3K4me1,ENCFF218XJQ,ENCSR430ULY,2,0.96,
+tcd4_naive,H3K4me3,ENCFF078XQO,ENCSR161XBV,2,1.17,
+tcd4_naive,H3K9me3,ENCFF727UVG,ENCSR229QYR,2,1.34,
+th2_act,H3K27ac,ENCFF496HBZ,ENCSR002RFV,1,0.77,"male adult (35 years) treated with 5 μg/mL Interferon-gamma antibody for 36 hours, anti-CD3 and anti-CD28 coated beads for 24 hours, 10 ng/mL Interleukin-2 for 14 days, anti-CD3 and anti-CD28 coated beads for 14 days, 100 ng/mL Interleukin-4 for 36 hours"
+th2_act,H3K27me3,ENCFF729BVD,ENCSR301UDE,1,1.3,"male adult (35 years) treated with 5 μg/mL Interferon-gamma antibody for 36 hours, anti-CD3 and anti-CD28 coated beads for 24 hours, 10 ng/mL Interleukin-2 for 14 days, anti-CD3 and anti-CD28 coated beads for 14 days, 100 ng/mL Interleukin-4 for 36 hours"
+th2_act,H3K36me3,ENCFF756ZCQ,ENCSR777URB,1,1.18,"male adult (35 years) treated with 5 μg/mL Interferon-gamma antibody for 36 hours, anti-CD3 and anti-CD28 coated beads for 24 hours, 10 ng/mL Interleukin-2 for 14 days, anti-CD3 and anti-CD28 coated beads for 14 days, 100 ng/mL Interleukin-4 for 36 hours"
+th2_act,H3K4me1,ENCFF988ITK,ENCSR545YER,1,1.24,"male adult (35 years) treated with 5 μg/mL Interferon-gamma antibody for 36 hours, anti-CD3 and anti-CD28 coated beads for 24 hours, 10 ng/mL Interleukin-2 for 14 days, anti-CD3 and anti-CD28 coated beads for 14 days, 100 ng/mL Interleukin-4 for 36 hours"
+th2_act,H3K4me3,ENCFF293SFN,ENCSR697TWR,1,0.27,"male adult (35 years) treated with 5 μg/mL Interferon-gamma antibody for 36 hours, anti-CD3 and anti-CD28 coated beads for 24 hours, 10 ng/mL Interleukin-2 for 14 days, anti-CD3 and anti-CD28 coated beads for 14 days, 100 ng/mL Interleukin-4 for 36 hours"
+th2_act,H3K9me3,ENCFF086EGJ,ENCSR408XYA,1,1.31,"male adult (35 years) treated with 5 μg/mL Interferon-gamma antibody for 36 hours, anti-CD3 and anti-CD28 coated beads for 24 hours, 10 ng/mL Interleukin-2 for 14 days, anti-CD3 and anti-CD28 coated beads for 14 days, 100 ng/mL Interleukin-4 for 36 hours"
+th2,H3K27ac,ENCFF489NSZ,ENCSR414QLH,1,0.72,"male adult (35 years) treated with 5 μg/mL Interferon-gamma antibody for 36 hours, 100 ng/mL Interleukin-4 for 36 hours"
+th2,H3K27me3,ENCFF368XCP,ENCSR642JSR,1,1.26,"male adult (35 years) treated with 5 μg/mL Interferon-gamma antibody for 36 hours, 100 ng/mL Interleukin-4 for 36 hours"
+th2,H3K36me3,ENCFF392TSU,ENCSR477XQW,1,1.12,"male adult (35 years) treated with 5 μg/mL Interferon-gamma antibody for 36 hours, 100 ng/mL Interleukin-4 for 36 hours"
+th2,H3K4me1,ENCFF380XOR,ENCSR066VKF,1,1.18,"male adult (35 years) treated with 5 μg/mL Interferon-gamma antibody for 36 hours, 100 ng/mL Interleukin-4 for 36 hours"
+th2,H3K4me3,ENCFF151ZGR,ENCSR141CRA,1,0.51,"male adult (35 years) treated with 5 μg/mL Interferon-gamma antibody for 36 hours, 100 ng/mL Interleukin-4 for 36 hours"
+th2,H3K9me3,ENCFF742ARG,ENCSR327ZJA,1,1.4,"male adult (35 years) treated with 5 μg/mL Interferon-gamma antibody for 36 hours, 100 ng/mL Interleukin-4 for 36 hours"
+tcd4_naive_act,H3K27ac,ENCFF766FGE,ENCSR855OKE,1,1.75,"male adult (50 years) treated with 50 U/mL Interleukin-2 for 72 hours, anti-CD3 and anti-CD28 coated beads for 72 hours"
+tcd4_naive_act,H3K27me3,ENCFF542AHK,ENCSR030MGY,1,1.53,"male adult (42 years) treated with anti-CD3 and anti-CD28 coated beads for 24 hours, 50 U/mL Interleukin-2 for 24 hours"
+tcd4_naive_act,H3K36me3,ENCFF218PDU,ENCSR432JJQ,1,2.27,"male adult (50 years) treated with 50 U/mL Interleukin-2 for 72 hours, anti-CD3 and anti-CD28 coated beads for 72 hours"
+tcd4_naive_act,H3K4me1,ENCFF785RQS,ENCSR460TAJ,1,1.42,"male adult (42 years) treated with anti-CD3 and anti-CD28 coated beads for 24 hours, 50 U/mL Interleukin-2 for 24 hours"
+tcd4_naive_act,H3K4me3,ENCFF147IYE,ENCSR236OFL,1,0.41,"male adult (42 years) treated with anti-CD3 and anti-CD28 coated beads for 24 hours, 50 U/mL Interleukin-2 for 24 hours"
+tcd4_naive_act,H3K9me3,ENCFF025AHD,ENCSR260EVS,1,2.65,"male adult (48 years) treated with 50 U/mL Interleukin-2 for 72 hours, anti-CD3 and anti-CD28 coated beads for 72 hours"
+tcd4_mem_act,H3K27ac,ENCFF289NXD,ENCSR003SWN,1,0.85,male adult (43 years) treated with anti-CD3 and anti-CD28 coated beads for 36 hours
+tcd4_mem_act,H3K27me3,ENCFF139QHX,ENCSR541VWV,1,1.75,male adult (43 years) treated with anti-CD3 and anti-CD28 coated beads for 36 hours
+tcd4_mem_act,H3K36me3,ENCFF147EEP,ENCSR764KHZ,1,1.59,male adult (43 years) treated with anti-CD3 and anti-CD28 coated beads for 36 hours
+tcd4_mem_act,H3K4me1,ENCFF346KNN,ENCSR640GZL,1,1.49,"male adult (43 years) treated with 10 ng/mL Interleukin-2 for 5 days, anti-CD3 and anti-CD28 coated beads for 7 days"
+tcd4_mem_act,H3K4me3,ENCFF916NRZ,ENCSR723MMA,1,0.57,male adult (43 years) treated with anti-CD3 and anti-CD28 coated beads for 36 hours
+tcd4_mem_act,H3K9me3,ENCFF447PHP,ENCSR895OTJ,1,1.47,male adult (43 years) treated with anti-CD3 and anti-CD28 coated beads for 36 hours
+tcd4_mem,H3K27ac,ENCFF653TLI,ENCSR724GUS,2,0.94,
+tcd4_mem,H3K27me3,ENCFF402DAY,ENCSR702RZM,2,1.21,
+tcd4_mem,H3K36me3,ENCFF190AJB,ENCSR580WRV,2,1.49,
+tcd4_mem,H3K4me1,ENCFF061JOB,ENCSR887ESB,2,1.13,
+tcd4_mem,H3K4me3,ENCFF975SNY,ENCSR457FQI,2,0.57,
+tcd4_mem,H3K9me3,ENCFF301EPC,ENCSR117IQD,2,0.76,
+dendritic,H3K27ac,ENCFF942NBZ,ENCSR630SSL,1,0.91,"male adult (51 years) treated with 40 ng/mL Interleukin-4 for 4 days, 50 ng/mL granulocyte-macrophage colony-stimulating factor for 4 days"
+dendritic,H3K27me3,ENCFF090MAF,ENCSR753RMT,1,1.23,"male adult (51 years) treated with 40 ng/mL Interleukin-4 for 4 days, 50 ng/mL granulocyte-macrophage colony-stimulating factor for 4 days"
+dendritic,H3K36me3,ENCFF397NNM,ENCSR745BMJ,1,1.03,"male adult (51 years) treated with 40 ng/mL Interleukin-4 for 4 days, 50 ng/mL granulocyte-macrophage colony-stimulating factor for 4 days"
+dendritic,H3K4me1,ENCFF951WDV,ENCSR748IOD,1,1.24,"male adult (51 years) treated with 40 ng/mL Interleukin-4 for 4 days, 50 ng/mL granulocyte-macrophage colony-stimulating factor for 4 days"
+dendritic,H3K4me3,ENCFF300TPQ,ENCSR047WCC,1,0.16,"male adult (51 years) treated with 40 ng/mL Interleukin-4 for 4 days, 50 ng/mL granulocyte-macrophage colony-stimulating factor for 4 days"
+dendritic,H3K9me3,ENCFF661DYT,ENCSR015IZP,1,1.85,"male adult (51 years) treated with 40 ng/mL Interleukin-4 for 4 days, 50 ng/mL granulocyte-macrophage colony-stimulating factor for 4 days"
+ectoderm,H3K27ac,ENCFF994HCY,ENCSR747HAM,2,0.4,male embryo
+ectoderm,H3K27me3,ENCFF086TVU,ENCSR690GLT,2,0.37,male embryo
+ectoderm,H3K36me3,ENCFF547WHR,ENCSR366OIQ,1,0.27,male embryo
+ectoderm,H3K4me1,ENCFF832WZA,ENCSR136ZLJ,1,0.26,male embryo
+ectoderm,H3K4me3,ENCFF008WQX,ENCSR807LJO,2,0.28,male embryo
+ectoderm,H3K9me3,ENCFF860JIT,ENCSR235CEI,2,0.4,male embryo
+hap1,H3K27ac,ENCFF730PAV,ENCSR131DVD,2,2.71,
+hap1,H3K27me3,ENCFF375LTF,ENCSR891YFI,2,2.87,
+hap1,H3K36me3,ENCFF490WCQ,ENCSR121CWP,2,4.36,
+hap1,H3K4me1,ENCFF884TTU,ENCSR450JTP,2,4.34,
+hap1,H3K4me3,ENCFF487XII,ENCSR882CQE,2,2.61,
+hap1,H3K9me3,ENCFF396PFA,ENCSR460TQV,2,2.9,
+mesoderm,H3K27ac,ENCFF376TDW,ENCSR931WLE,2,0.71,male embryo
+mesoderm,H3K27me3,ENCFF020GZO,ENCSR000DSL,2,0.49,"female embryo treated with 5 ng/mL Fibroblast growth factor 2 for 2 days, 6 ng/mL Activin A for 2 days, 10 ng/mL Bone morphogenetic protein 4 for 2 days"
+mesoderm,H3K36me3,ENCFF658ASP,ENCSR000DSH,2,0.61,"female embryo treated with 5 ng/mL Fibroblast growth factor 2 for 2 days, 6 ng/mL Activin A for 2 days, 10 ng/mL Bone morphogenetic protein 4 for 2 days"
+mesoderm,H3K4me1,ENCFF549NLH,ENCSR410FIQ,1,0.25,male embryo
+mesoderm,H3K4me3,ENCFF394XIU,ENCSR000DSE,2,0.45,"female embryo treated with 5 ng/mL Fibroblast growth factor 2 for 2 days, 6 ng/mL Activin A for 2 days, 10 ng/mL Bone morphogenetic protein 4 for 2 days"
+mesoderm,H3K9me3,ENCFF284ANB,ENCSR887ZPC,2,0.67,male embryo
+sknmc,H3K27ac,ENCFF247PMT,ENCSR835MMN,2,1.23,
+sknmc,H3K36me3,ENCFF635MJE,ENCSR526PZM,2,1.41,
+sknmc,H3K4me1,ENCFF267JOD,ENCSR152QRE,2,1.52,
+sknmc,H3K4me3,ENCFF243CRW,ENCSR287VPM,2,1.38,
+sknmc,H3K9ac,ENCFF750WSP,ENCSR111QAW,2,1.22,
+sknmc,H3K9me3,ENCFF184WHQ,ENCSR679CHH,2,1.08,
+bmvec,CTCF,ENCFF176ELT,ENCSR000DTA,2,0.47,
+bmvec,H3K27ac,ENCFF575FKS,ENCSR111QCU,2,2.3,
+bmvec,H3K27me3,ENCFF250LHY,ENCSR032CAS,2,2.83,
+bmvec,H3K36me3,ENCFF785ZQW,ENCSR587VHH,2,2.79,
+bmvec,H3K4me3,ENCFF559ALK,ENCSR000DTC,2,0.31,
+hmec_deep,CTCF,ENCFF804LBC,ENCSR000ALV,2,0.48,female adult (50 years)
+hmec_deep,H3K27ac,ENCFF425YUM,ENCSR000ALW,2,0.57,female adult (50 years)
+hmec_deep,H3K27me3,ENCFF530KJI,ENCSR000ALX,2,0.53,female adult (50 years)
+hmec_deep,H3K36me3,ENCFF548ZUC,ENCSR000ALY,2,0.53,female adult (50 years)
+hmec_deep,H3K4me1,ENCFF636BCN,ENCSR000AMJ,2,0.82,female adult (50 years)
+hmec_deep,H3K4me2,ENCFF577POX,ENCSR000AMK,2,0.63,female adult (50 years)
+hmec_deep,H3K4me3,ENCFF977KZW,ENCSR016JWS,2,1.5,female adult (50 years)
+hmec_deep,H3K79me2,ENCFF151XOU,ENCSR000ASB,2,0.81,female adult (50 years)
+hmec_deep,H3K9ac,ENCFF604MDB,ENCSR000ALZ,2,0.47,female adult (50 years)
+hmec_deep,H3K9me3,ENCFF269WLZ,ENCSR000ARG,2,0.58,female adult (50 years)
+hmec_deep,H4K20me1,ENCFF413YIT,ENCSR000AMM,2,0.76,female adult (50 years)
+huvec_deep,CTCF,ENCFF047DPU,ENCSR000DLW,2,0.24,newborn
+huvec_deep,H3K27ac,ENCFF955PAU,ENCSR000ALB,2,0.28,newborn
+huvec_deep,H3K27me3,ENCFF149MVN,ENCSR000DVO,2,0.41,newborn
+huvec_deep,H3K36me3,ENCFF983DWS,ENCSR000ALC,3,0.31,newborn
+huvec_deep,H3K4me1,ENCFF254KUQ,ENCSR000AKL,3,0.35,newborn
+huvec_deep,H3K4me2,ENCFF618JRS,ENCSR000AKM,2,0.3,newborn
+huvec_deep,H3K4me3,ENCFF161GMO,ENCSR578QSO,2,0.87,newborn
+huvec_deep,H3K79me2,ENCFF685QOB,ENCSR000ASD,2,0.54,newborn
+huvec_deep,H3K9ac,ENCFF531SCB,ENCSR000ALD,3,0.24,newborn
+huvec_deep,H3K9me3,ENCFF846FWZ,ENCSR000ATB,2,0.66,newborn
+huvec_deep,H4K20me1,ENCFF034IQH,ENCSR000ALF,3,0.36,newborn
+pc3,CTCF,ENCFF756ESH,ENCSR359LOD,2,1.72,
+pc3,H3K27ac,ENCFF537PUA,ENCSR826UTD,2,1.64,
+pc3,H3K27me3,ENCFF682MGB,ENCSR881TWJ,2,2.03,
+pc3,H3K36me3,ENCFF519YBG,ENCSR849APH,2,2.03,
+pc3,H3K4me1,ENCFF734QNV,ENCSR566UMF,2,1.85,
+pc3,H3K4me2,ENCFF185UEI,ENCSR788EQL,2,1.7,
+pc3,H3K4me3,ENCFF319OET,ENCSR275NCH,2,1.71,
+pc3,H3K79me2,ENCFF914HRE,ENCSR695SCQ,2,1.99,
+pc3,H3K9ac,ENCFF611FMK,ENCSR197QXT,2,1.71,
+pc3,H3K9me3,ENCFF302MER,ENCSR339ZMJ,2,2.04,
+pc3,H4K20me1,ENCFF058DRV,ENCSR764KFK,2,2.07,
+nk,CTCF,ENCFF956MZC,ENCSR856TKC,1,1.5,male adult (33 years)
+nk,H3K27ac,ENCFF447DVQ,ENCSR525MZF,2,2.2,"female adult (41 years) treated with 100 ng/mL Interleukin-18 for 72 hours, 100 ng/mL Interleukin-12 subunit beta for 72 hours, 100 ng/mL Interleukin-12 subunit alpha for 72 hours, 100 ng/mL Interleukin-15 for 72 hours"
+nk,H3K27me3,ENCFF868QII,ENCSR639NIG,2,3.97,"female adult (41 years) treated with 100 ng/mL Interleukin-18 for 72 hours, 100 ng/mL Interleukin-12 subunit beta for 72 hours, 100 ng/mL Interleukin-12 subunit alpha for 72 hours, 100 ng/mL Interleukin-15 for 72 hours"
+nk,H3K36me3,ENCFF219YLW,ENCSR374XMP,2,2.7,"female adult (41 years) treated with 100 ng/mL Interleukin-18 for 72 hours, 100 ng/mL Interleukin-12 subunit beta for 72 hours, 100 ng/mL Interleukin-12 subunit alpha for 72 hours, 100 ng/mL Interleukin-15 for 72 hours"
+nk,H3K4me1,ENCFF653FIU,ENCSR806KBO,2,2.76,"female adult (41 years) treated with 100 ng/mL Interleukin-18 for 72 hours, 100 ng/mL Interleukin-12 subunit beta for 72 hours, 100 ng/mL Interleukin-12 subunit alpha for 72 hours, 100 ng/mL Interleukin-15 for 72 hours"
+nk,H3K4me3,ENCFF408GEO,ENCSR822WVQ,2,1.03,"female adult (41 years) treated with 100 ng/mL Interleukin-18 for 72 hours, 100 ng/mL Interleukin-12 subunit beta for 72 hours, 100 ng/mL Interleukin-12 subunit alpha for 72 hours, 100 ng/mL Interleukin-15 for 72 hours"
+nk,H3K9me3,ENCFF214TUS,ENCSR870XPB,2,2.68,"female adult (41 years) treated with 100 ng/mL Interleukin-18 for 72 hours, 100 ng/mL Interleukin-12 subunit beta for 72 hours, 100 ng/mL Interleukin-12 subunit alpha for 72 hours, 100 ng/mL Interleukin-15 for 72 hours"
+caco2,CTCF,ENCFF227NGR,ENCSR000DQN,2,0.35,
+caco2,H3K27ac,ENCFF766NLY,ENCSR571QQB,1,0.99,
+caco2,H3K27me3,ENCFF120MMZ,ENCSR000DQL,2,0.45,
+caco2,H3K36me3,ENCFF920MFN,ENCSR000DQK,2,0.38,
+caco2,H3K4me1,ENCFF135XXE,ENCSR061UOM,2,4.36,
+caco2,H3K4me3,ENCFF027JAD,ENCSR000DQM,2,0.23,
+caco2,H3K9me3,ENCFF904AUC,ENCSR401WUV,2,4.4,
+panc1,CTCF,ENCFF004ITE,ENCSR203QEB,2,4.28,
+panc1,H3K27ac,ENCFF493AZX,ENCSR000EXK,2,0.82,
+panc1,H3K27me3,ENCFF080YJR,ENCSR000FCO,2,0.86,
+panc1,H3K36me3,ENCFF754CHS,ENCSR000FCM,2,0.66,
+panc1,H3K4me1,ENCFF312AFB,ENCSR000EXJ,2,0.69,
+panc1,H3K4me3,ENCFF860FUS,ENCSR000DXB,2,0.42,
+panc1,H3K9me3,ENCFF501TAO,ENCSR000FCN,2,0.83,
+h9,H3K27ac,ENCFF803QZK,ENCSR642ONO,3,4.43,
+h9,H3K4me1,ENCFF398KYZ,ENCSR419UJI,3,5.34,
+h9,H3K9me3,ENCFF102IQJ,ENCSR134OWL,3,4.94,
+h9,H3K36me3,ENCFF255XUR,ENCSR341WEF,3,5.26,
+h9,CTCF,ENCFF963CHU,ENCSR871MKQ,3,2.29,
+h9,H3K4me3,ENCFF462TXF,ENCSR526UWU,3,2.63,
+h9,H3K27me3,ENCFF201SJZ,ENCSR725YWL,3,4.26,
+h9,H4K20me1,ENCFF548ENQ,ENCSR729NVN,1,0.14,
+h9,H3K79me2,ENCFF974LDP,ENCSR188GJE,2,0.89,
+h9,H3K9ac,ENCFF936ETS,ENCSR879TAS,2,0.55,
+h9,H3K4me2,ENCFF580GDA,ENCSR730POX,2,0.61,
+hl60s4,H3K4me3,ENCFF695YII,ENCSR000DUO,2,0.17,
+hl60s4,H3K27ac,ENCFF383GZA,ENCSR919WLM,2,2.44,
+hl60s4,H3K27me3,ENCFF925LNP,ENCSR198IHT,2,2.46,
+hl60s4,CTCF,ENCFF244CXJ,ENCSR000DUP,1,0.15,
+jurkat,H3K4me3,ENCFF094QHV,ENCSR000DVU,2,0.43,
