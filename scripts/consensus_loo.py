@@ -43,20 +43,23 @@ def main():
     ap.add_argument("--full-name", default=None,
                     help="output name of the full consensus (default consensus<N>)")
     ap.add_argument("--tmp", required=True, help="staging folder for the per-chunk arrays")
+    ap.add_argument("--out-dir", default=None, help="folder for the consensus maps (default: --dir)")
     a = ap.parse_args()
     global OE
     if a.dir:
         OE = Path(a.dir)
+    out = Path(a.out_dir) if a.out_dir else OE
+    out.mkdir(parents=True, exist_ok=True)
     k = a.res // 1000
     N = len(a.cells)
-    full = OE / f"{a.full_name or f'consensus{N}'}_proper_{k}kb.cool"
-    loo = {c: OE / f"consensus_loo_{c}_proper_{k}kb.cool" for c in a.cells}
+    full = out / f"{a.full_name or f'consensus{N}'}_proper_{k}kb.cool"
+    loo = {c: out / f"consensus_loo_{c}_proper_{k}kb.cool" for c in a.cells}
     todo = {"full": full, **loo}
     if all(p.exists() for p in todo.values()):
         print("all outputs exist")
         return
     clrs = [cooler.Cooler(str(cool_of(c, a.res))) for c in a.cells]
-    grid = cooler.Cooler(str(cool_of("gm12878", a.res)))
+    grid = cooler.Cooler(str(cool_of(a.cells[0], a.res)))
     bins = grid.bins()[:][["chrom", "start", "end"]]
     offs = []
     for c in clrs:
