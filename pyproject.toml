@@ -18,12 +18,16 @@ dependencies = [
     "pyBigWig",
     "pyfaidx",
     "scipy",
+    "pandas",
+    "h5py",
     "matplotlib",
+    "pygenometracks>=3.9",
+    "hic2cool",
+    "pytest",
 ]
 
 [project.optional-dependencies]
-plot = ["pygenometracks>=3.9"]
-test = ["pytest"]
+scc = ["hicrep"]
 
 [project.scripts]
 flexcible = "flexcible.cli:main"

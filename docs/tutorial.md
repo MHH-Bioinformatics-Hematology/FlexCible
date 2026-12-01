@@ -53,7 +53,15 @@ python scripts/oe_proper.py --input data/hic/4DNFIXP4QG5B.mcool --output data/oe
 python scripts/oe_proper.py --input data/hic/4DNFIJTOIGOI.mcool --output data/oe/imr90_proper_25kb.cool --binsize 25000
 ```
 
-An ENCODE `.hic` file is first converted to a cool file and balanced (`hicxchange hic2cool`, then `cooler balance --ignore-diags 2 --max-iters 500`); `scripts/independent_validation_fetch.py` does this for four cell types and serves as a template.
+An ENCODE `.hic` file is first converted to a cool file and balanced:
+
+```bash
+hic2cool convert data/hic/ENCFF123ABC.hic data/hic/encode_cell_25kb.cool -r 25000
+cooler balance --ignore-diags 2 --max-iters 500 data/hic/encode_cell_25kb.cool
+python scripts/oe_proper.py --input data/hic/encode_cell_25kb.cool --output data/oe/encode_cell_proper_25kb.cool --binsize 25000
+```
+
+`scripts/independent_validation_fetch.py` does this for four cell types and serves as a template.
 
 ## 4. Consensus maps
 

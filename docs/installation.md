@@ -5,24 +5,25 @@ FlexCible is a Python package (3.10 or later) built on PyTorch. It needs cooler,
 ## With conda or mamba
 
 ```bash
-mamba create -n flexcible -c conda-forge -c bioconda python=3.11 pytorch cooler pybigwig pyfaidx numpy scipy pyyaml tqdm matplotlib "pygenometracks>=3.9" pytest
+mamba create -n flexcible -c conda-forge -c bioconda python=3.11 pytorch cooler pybigwig pyfaidx numpy scipy pandas h5py pyyaml tqdm matplotlib "pygenometracks>=3.9" hic2cool pytest
 mamba activate flexcible
 git clone https://github.com/MHH-Bioinformatics-Hematology/FlexCible.git
 cd FlexCible
 pip install -e .
 ```
 
-For a CUDA build of PyTorch follow the selector at pytorch.org and install `torch` first, then the remaining packages.
+Both channels are needed: pytest, pandas and the dependencies of pygenometracks come from conda-forge, cooler, hic2cool and pygenometracks from bioconda. The command installs everything the tutorial, the quickstart and the test suite use. For a CUDA build of PyTorch follow the selector at pytorch.org and install `torch` first, then the remaining packages.
+
+Tested on Ubuntu 24.04 with Python 3.12, PyTorch 2.12, cooler 0.10.4, pyBigWig 0.3.22, pyfaidx 0.9.0, numpy 1.26, scipy 1.17 and pygenometracks 3.9. A fresh environment installs in about five to ten minutes with mamba, most of it the PyTorch download; `pip install -e .` takes seconds.
 
 ## Optional dependencies
 
 | package | used for |
 |---|---|
-| `pygenometracks` | the region plots of `flexcible plot` (installed by the command above) |
-| `pytest` | the test suite (installed by the command above) |
 | `hicrep` | the stratum-adjusted correlation coefficient in `flexcible evaluate`; without it, a built-in implementation of the same measure is used |
-| `hicexplorer` | TAD and loop calls in the whole-chromosome evaluation (`hicFindTADs`, `hicDetectLoops`) and plotting of predicted maps |
-| `torch.compile` support (PyTorch 2.1 or later) | faster training; set `train.compile: false` to run without it |
+| `hicexplorer`, `cooltools`, HiGlass | viewing and further analysis of the predicted cool files; not called by FlexCible |
+
+`torch.compile` (PyTorch 2.1 or later) speeds up training; set `train.compile: false` to run without it.
 
 ## Check the installation
 
