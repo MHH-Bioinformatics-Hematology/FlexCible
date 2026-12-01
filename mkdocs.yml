@@ -24,6 +24,7 @@ nav:
   - Quickstart (toy data, minutes): quickstart.md
   - Tutorial, A to Z: tutorial.md
   - Predicting with the released models: pretrained.md
+  - Model card: model_card.md
   - Configuration reference: configuration.md
   - Command line: cli.md
   - Troubleshooting: troubleshooting.md

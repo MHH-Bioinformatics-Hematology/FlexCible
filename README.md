@@ -30,7 +30,7 @@ flexcible predict --config flexcible_release/flexcible_10kb.yaml \
     --out mycell_10kb.cool
 ```
 
-The output holds log observed/expected values within 2 Mb of the diagonal and opens in HiGlass, HiCExplorer and cooltools. `--no-reference` predicts from the marks alone, `--bin-size` sets another bin size, and `--renormalize-tracks` fits the track statistics on a sample whose signal scale differs from ENCODE fold change. See the [released model page](https://flexcible.readthedocs.io/en/latest/pretrained/).
+The output holds log observed/expected values within 2 Mb of the diagonal and opens in HiGlass, HiCExplorer and cooltools. `--no-reference` predicts from the marks alone, `--bin-size` sets another bin size, and `--renormalize-tracks` fits the track statistics on a sample whose signal scale differs from ENCODE fold change. See the [released model page](https://flexcible.readthedocs.io/en/latest/pretrained/) and the [model card](https://flexcible.readthedocs.io/en/latest/model_card/).
 
 ## Training a model
 

@@ -397,6 +397,9 @@ def main():
         if not dry:
             shutil.copyfile(OLD / "record1_models_12cell" / name, out / name)
     MANIFEST.append(("NOTICE_DATA.md", "sources, accessions and terms of the underlying data"))
+    MANIFEST.append(("MODEL_CARD.md", "model card of the released checkpoint (Hugging Face template)"))
+    if not dry:
+        shutil.copyfile(REPO / "docs" / "model_card.md", out / "MODEL_CARD.md")
     MANIFEST.append(("README.md", "contents and use of this record"))
     MANIFEST.append(("metadata.json", "Zenodo metadata"))
     if not dry:
