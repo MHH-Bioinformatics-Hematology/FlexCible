@@ -22,7 +22,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-plot = ["pygenometracks"]
+plot = ["pygenometracks>=3.9"]
 test = ["pytest"]
 
 [project.scripts]

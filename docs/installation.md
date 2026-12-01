@@ -5,7 +5,7 @@ FlexCible is a Python package (3.10 or later) built on PyTorch. It needs cooler,
 ## With conda or mamba
 
 ```bash
-mamba create -n flexcible -c conda-forge -c bioconda python=3.11 pytorch cooler pybigwig pyfaidx numpy scipy pyyaml tqdm matplotlib pygenometracks pytest
+mamba create -n flexcible -c conda-forge -c bioconda python=3.11 pytorch cooler pybigwig pyfaidx numpy scipy pyyaml tqdm matplotlib "pygenometracks>=3.9" pytest
 mamba activate flexcible
 git clone https://github.com/MHH-Bioinformatics-Hematology/FlexCible.git
 cd FlexCible
