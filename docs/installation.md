@@ -5,7 +5,7 @@ FlexCible is a Python package (3.10 or later) built on PyTorch. It needs cooler,
 ## With conda or mamba
 
 ```bash
-mamba create -n flexcible -c conda-forge -c bioconda python=3.11 pytorch cooler pybigwig pyfaidx numpy scipy pyyaml tqdm matplotlib
+mamba create -n flexcible -c conda-forge -c bioconda python=3.11 pytorch cooler pybigwig pyfaidx numpy scipy pyyaml tqdm matplotlib pygenometracks pytest
 mamba activate flexcible
 git clone https://github.com/MHH-Bioinformatics-Hematology/FlexCible.git
 cd FlexCible
@@ -18,6 +18,8 @@ For a CUDA build of PyTorch follow the selector at pytorch.org and install `torc
 
 | package | used for |
 |---|---|
+| `pygenometracks` | the region plots of `flexcible plot` (installed by the command above) |
+| `pytest` | the test suite (installed by the command above) |
 | `hicrep` | the stratum-adjusted correlation coefficient in `flexcible evaluate`; without it, a built-in implementation of the same measure is used |
 | `hicexplorer` | TAD and loop calls in the whole-chromosome evaluation (`hicFindTADs`, `hicDetectLoops`) and plotting of predicted maps |
 | `torch.compile` support (PyTorch 2.1 or later) | faster training; set `train.compile: false` to run without it |

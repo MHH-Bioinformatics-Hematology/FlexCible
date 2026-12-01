@@ -7,7 +7,7 @@ One trained model serves every use: it accepts any subset of the marks, works wi
 ## Installation
 
 ```bash
-mamba create -n flexcible -c conda-forge -c bioconda python=3.11 pytorch cooler pybigwig pyfaidx numpy scipy pyyaml tqdm matplotlib
+mamba create -n flexcible -c conda-forge -c bioconda python=3.11 pytorch cooler pybigwig pyfaidx numpy scipy pyyaml tqdm matplotlib pygenometracks pytest
 mamba activate flexcible
 git clone https://github.com/MHH-Bioinformatics-Hematology/FlexCible.git
 cd FlexCible

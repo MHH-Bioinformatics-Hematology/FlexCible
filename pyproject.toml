@@ -21,6 +21,10 @@ dependencies = [
     "matplotlib",
 ]
 
+[project.optional-dependencies]
+plot = ["pygenometracks"]
+test = ["pytest"]
+
 [project.scripts]
 flexcible = "flexcible.cli:main"
 
